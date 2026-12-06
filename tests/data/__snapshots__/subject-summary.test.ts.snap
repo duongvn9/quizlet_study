@@ -139,6 +139,57 @@ exports[`summary of hcm202-pt matches the reviewed snapshot 1`] = `
 }
 `;
 
+exports[`summary of hrm202c matches the reviewed snapshot 1`] = `
+{
+  "answers": {
+    "A": 184,
+    "A+B": 9,
+    "A+B+C": 17,
+    "A+B+D": 1,
+    "A+C": 1,
+    "A+C+D": 2,
+    "A+D": 2,
+    "B": 45,
+    "B+C": 4,
+    "B+C+D": 3,
+    "B+D": 1,
+    "C": 46,
+    "D": 31,
+  },
+  "contentVersion": 1,
+  "duplicatePromptGroups": [
+    [
+      143,
+      144,
+    ],
+    [
+      266,
+      310,
+    ],
+  ],
+  "id": "hrm202c",
+  "needsReview": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+  ],
+  "optionCounts": {
+    "2": 25,
+    "3": 1,
+    "4": 320,
+  },
+  "questionCount": 346,
+  "types": {
+    "multiple-choice": 40,
+    "single-choice": 306,
+  },
+}
+`;
+
 exports[`summary of mln111-fe matches the reviewed snapshot 1`] = `
 {
   "answers": {
